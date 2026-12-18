@@ -1,8 +1,8 @@
 # Lantern Court — Duel of the Four Suits
 
 [![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounties/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/chii66550-ship-it/best-card-game-20261218-0000/rank.svg)](https://make.fun/bounties/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/chii66550-ship-it/best-card-game-20261218-0000/reward.svg)](https://make.fun/bounties/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/chii66550-ship-it/best-card-game-20261218-0000-lantern-court/rank.svg)](https://make.fun/bounties/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/chii66550-ship-it/best-card-game-20261218-0000-lantern-court/reward.svg)](https://make.fun/bounties/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A duelling card game against three lantern keepers, played with an ordinary
 52-card deck where every suit is a verb. The court duels with open hands:
